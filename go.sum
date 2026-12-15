@@ -1,0 +1,6 @@
+github.com/GRbit/go-pcre/v2 v2.0.0 h1:6p/N2g3+jMlY6hVh2p/l/twgBYqzISvZlhL63rWOmSQ=
+github.com/GRbit/go-pcre/v2 v2.0.0/go.mod h1:O39dDvuS/n7utG5Lr71GfJGmpUOfdIYVxwNPyrAoSKE=
+github.com/prantlf/go-debug v1.0.0 h1:F/rYGC4b3wGLPVjeJsqH0eHK5LBTgngOVvQIiDyT13g=
+github.com/prantlf/go-debug v1.0.0/go.mod h1:mXLvmAUBBvjUFz4m+N6VnBg3w7tGZ/rbwbJkbb76mFs=
+github.com/prantlf/go-strutil v1.0.0 h1:1OMWzeiPqqyVPQm5+1dBhD7AXj+jVgZqo1Lz2HlBlmo=
+github.com/prantlf/go-strutil v1.0.0/go.mod h1:eV4wqwrOaCuSrek5V4eUtWrBfjZeH+7MmFm4Nr1CL+o=
